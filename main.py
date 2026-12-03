@@ -12,7 +12,7 @@ logging.disable(logging.CRITICAL)
 logger = logging.getLogger(__name__)
 REQUEST_TIMEOUT = 30
 DEFAULT_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
-wlzbi.logo("WLZBI","Telegram : @rejerks | Join @parithings")
+wlzbi.logo("DEVA-KING","Telegram : @rejerks | Join @parithings")
 async def run_instagram(func, *args, **kwargs):
     return await asyncio.wait_for(asyncio.to_thread(func, *args, **kwargs), timeout=REQUEST_TIMEOUT)
 
